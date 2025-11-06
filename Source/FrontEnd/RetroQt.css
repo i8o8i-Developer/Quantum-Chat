@@ -1,0 +1,322 @@
+/* Professional Retro Theme For PyQt6 P2P Chat Application */
+/* Enhanced With Modern Feedback And Status Indicators */
+
+QWidget {
+    background-color: #0a0e14;
+    color: #29b929;
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 14px;
+}
+
+/* Main Window */
+QMainWindow {
+    background-color: #0a0e14;
+}
+
+/* Panel Styles */
+QFrame#Panel {
+    background-color: #0f1419;
+    border: 2px solid #2d3847;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* Action Buttons With Enhanced Feedback */
+QPushButton#ActionButton {
+    background-color: #151a23;
+    color: #d5e5d5;
+    border: 2px solid #2d3847;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QPushButton#ActionButton:hover {
+    background-color: #1c2332;
+    border-color: #29b929;
+    color: #29b929;
+}
+
+QPushButton#ActionButton:pressed {
+    background-color: #29b929;
+    color: #0a0e14;
+    border-color: #29b929;
+}
+
+QPushButton#ActionButton:disabled {
+    background-color: #0f1419;
+    color: #555555;
+    border-color: #1c2332;
+}
+
+/* Standard Buttons */
+QPushButton {
+    background-color: #151a23;
+    color: #d5e5d5;
+    border: 2px solid #2d3847;
+    border-radius: 3px;
+    padding: 8px 16px;
+    font-family: "Courier New", monospace;
+}
+
+QPushButton:hover {
+    background-color: #1c2332;
+    border-color: #29b929;
+}
+
+QPushButton:pressed {
+    background-color: #29b929;
+    color: #0a0e14;
+}
+
+QPushButton:disabled {
+    background-color: #0f1419;
+    color: #555555;
+}
+
+/* Chat Display */
+QTextEdit#ChatDisplay {
+    background-color: #0a0e14;
+    color: #29b929;
+    border: 2px solid #2d3847;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Message Input */
+QTextEdit#MessageInput {
+    background-color: #151a23;
+    color: #d5e5d5;
+    border: 2px solid #2d3847;
+    border-radius: 5px;
+    padding: 8px;
+    font-family: "Courier New", monospace;
+}
+
+QTextEdit#MessageInput:focus {
+    border-color: #29b929;
+}
+
+/* General Text Edit */
+QTextEdit {
+    background-color: #151a23;
+    color: #29b929;
+    border: 2px solid #2d3847;
+    padding: 5px;
+    font-family: "Courier New", monospace;
+}
+
+/* List Widget */
+QListWidget {
+    background-color: #0f1419;
+    color: #29b929;
+    border: 2px solid #2d3847;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: "Courier New", monospace;
+}
+
+QListWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #1c2332;
+}
+
+QListWidget::item:hover {
+    background-color: #151a23;
+    color: #29b929;
+}
+
+QListWidget::item:selected {
+    background-color: #29b929;
+    color: #0a0e14;
+    font-weight: bold;
+}
+
+/* Labels */
+QLabel#PanelTitle {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+QLabel#SectionTitle {
+    color: #d5e5d5;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+    text-transform: uppercase;
+}
+
+QLabel#StatusLabel {
+    color: #d5e5d5;
+    font-size: 12px;
+    padding: 5px;
+}
+
+QLabel#ActivityLabel {
+    font-size: 13px;
+    font-weight: bold;
+    padding: 3px;
+}
+
+QLabel#ServerStatus {
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px;
+}
+
+/* Progress Bar With Animation */
+QProgressBar {
+    background-color: #0f1419;
+    border: 2px solid #2d3847;
+    border-radius: 5px;
+    text-align: center;
+    color: #29b929;
+    font-weight: bold;
+    height: 25px;
+}
+
+QProgressBar::chunk {
+    background-color: #29b929;
+    border-radius: 3px;
+}
+
+/* Scroll Bars */
+QScrollBar:vertical {
+    background-color: #0f1419;
+    width: 15px;
+    border: 1px solid #2d3847;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #29b929;
+    min-height: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #32d632;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+    border: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #0f1419;
+    height: 15px;
+    border: 1px solid #2d3847;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #29b929;
+    min-width: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #32d632;
+}
+
+/* Line Edit */
+QLineEdit {
+    background-color: #151a23;
+    color: #d5e5d5;
+    border: 2px solid #2d3847;
+    border-radius: 3px;
+    padding: 5px;
+}
+
+QLineEdit:focus {
+    border-color: #29b929;
+}
+
+/* Splitter */
+QSplitter::handle {
+    background-color: #2d3847;
+    width: 3px;
+    height: 3px;
+}
+
+QSplitter::handle:hover {
+    background-color: #29b929;
+}
+
+/* Tool Tips */
+QToolTip {
+    background-color: #151a23;
+    color: #29b929;
+    border: 2px solid #29b929;
+    padding: 5px;
+    font-family: "Courier New", monospace;
+}
+
+/* Status Bar */
+QStatusBar {
+    background-color: #0f1419;
+    color: #29b929;
+    border-top: 2px solid #2d3847;
+}
+
+/* Menu Bar */
+QMenuBar {
+    background-color: #0f1419;
+    color: #29b929;
+    border-bottom: 2px solid #2d3847;
+}
+
+QMenuBar::item:selected {
+    background-color: #29b929;
+    color: #0a0e14;
+}
+
+/* Message Box */
+QMessageBox {
+    background-color: #0a0e14;
+    color: #29b929;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+}
+
+/* Dialog */
+QDialog {
+    background-color: #0a0e14;
+    color: #29b929;
+}
+
+/* Tab Widget */
+QTabWidget::pane {
+    border: 2px solid #2d3847;
+    background-color: #0f1419;
+}
+
+QTabBar::tab {
+    background-color: #151a23;
+    color: #d5e5d5;
+    border: 2px solid #2d3847;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #29b929;
+    color: #0a0e14;
+    font-weight: bold;
+}
+
+QTabBar::tab:hover {
+    background-color: #1c2332;
+    border-color: #29b929;
+}
